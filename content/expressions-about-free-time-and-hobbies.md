@@ -139,15 +139,15 @@ The present perfect continuous tense emphasizes the continuity of a hobby and th
 
 # Q&A
 
-### **Q1: What do you usually do in your free time?**
+**Q1: What do you usually do in your free time?**
 
 In my free time, I engage in a variety of activities, but reading and hiking are my two main passions. I'm an avid reader of historical fiction and biographies, as they provide both entertainment and education. I make it a point to read at least 30 minutes every day, which has significantly expanded my vocabulary and general knowledge. On weekends, if the weather permits, I enjoy hiking in the nearby mountains. This not only keeps me physically fit but also allows me to connect with nature and escape the hustle and bustle of city life. Both hobbies help me relax and recharge, which is essential given my busy schedule.
 
-### **Q2: How did you develop an interest in this hobby?**
+**Q2: How did you develop an interest in this hobby?**
 
 My interest in photography developed when I received my first camera as a birthday gift at the age of 15. Initially, I simply took random snapshots, but over time, I became more intentional about composition and lighting. I started watching tutorial videos and reading photography blogs to improve my skills. What began as a casual interest soon turned into a passionate hobby when I realized how powerful images can be in telling stories and capturing fleeting moments. I've been hooked ever since and now invest significant time and effort into perfecting my craft.
 
-### **Q3: Do you prefer indoor or outdoor activities? Why?**
+**Q3: Do you prefer indoor or outdoor activities? Why?**
 
 I appreciate both indoor and outdoor activities, but if I had to choose, I would lean slightly towards outdoor pursuits. There's something invigorating about being in nature that I find difficult to replicate indoors. Activities like hiking, cycling, and even gardening allow me to get fresh air, exercise, and experience the changing seasons. However, I also value indoor activities like reading, playing musical instruments, and cooking, as they provide opportunities for relaxation and creativity regardless of the weather conditions. I believe a balanced mix of both types of activities contributes to a well-rounded lifestyle.
 
